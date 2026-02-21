@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elevate with Aisha | Business & Career Coach</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    line-height:1.7;
+    color:#1a1a1a;
+    background:#ffffff;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    background:white;
+    padding:20px 0;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    z-index:1000;
+}
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+}
+
+nav a{
+    margin-left:30px;
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#7a5af8;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#f5f3ff,#ffffff);
+    padding-top:80px;
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:600px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#7a5af8;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#5b3ee4;
+}
+
+.section{
+    padding:100px 0;
+    text-align:center;
+}
+
+.section h2{
+    font-family:'Playfair Display',serif;
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.services-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.service-card{
+    padding:40px 25px;
+    border:1px solid #eee;
+    transition:0.3s;
+}
+
+.service-card:hover{
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transform:translateY(-5px);
+}
+
+.testimonial{
+    max-width:700px;
+    margin:30px auto 0;
+    font-style:italic;
+}
+
+.cta-section{
+    background:#111;
+    color:white;
+}
+
+footer{
+    text-align:center;
+    padding:25px 0;
+    background:#f5f5f5;
+    font-size:14px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:34px;
+    }
+    nav{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">Elevate with Aisha</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#results">Results</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Build A Career & Business You’re Proud Of.</h1>
+        <p>I help ambitious professionals and early-stage founders gain clarity, confidence, and structured growth strategies.</p>
+        <a href="#contact" class="btn">Book a Strategy Call</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="container">
+        <h2>About Aisha</h2>
+        <p>
+            With over 7 years of experience in leadership development and business strategy,
+            I guide professionals who feel stuck or overwhelmed. My coaching blends clarity,
+            structure, and execution — so you move forward with confidence.
+        </p>
+    </div>
+</section>
+
+<section id="services" class="section">
+    <div class="container">
+        <h2>How I Can Help</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Career Clarity Coaching</h3>
+                <p>Identify your strengths and design a roadmap aligned with your goals.</p>
+            </div>
+            <div class="service-card">
+                <h3>Founder Strategy Sessions</h3>
+                <p>Build systems, structure and personal brand positioning.</p>
+            </div>
+            <div class="service-card">
+                <h3>Personal Growth Mentorship</h3>
+                <p>Confidence building, productivity systems and mindset upgrades.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="results" class="section">
+    <div class="container">
+        <h2>Client Results</h2>
+        <p class="testimonial">
+            “Within 3 months of working with Aisha, I transitioned into a leadership role
+            and doubled my freelance income. Her clarity framework changed everything.”
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="section cta-section">
+    <div class="container">
+        <h2>Ready To Elevate?</h2>
+        <p>Let’s build your next level with structure and confidence.</p>
+        <br>
+        <a href="#" class="btn">Schedule Your Free Call</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Elevate with Aisha. All rights reserved.
+</footer>
+
+</body>
+</html>
